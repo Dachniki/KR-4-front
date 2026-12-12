@@ -1,0 +1,88 @@
+/* ============================================================
+   Адаптивные стили (Mobile First).
+   Базовые стили лежат в style.css.
+   Здесь только расширения для широких экранов.
+   ============================================================ */
+
+/* ---------- 1. Планшеты (от 640px) ---------- */
+@media (min-width: 640px) {
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ---------- 2. Навигация и Hero (от 768px) ---------- */
+@media (min-width: 768px) {
+    .site-nav__list {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .site-header__inner {
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-md);
+    }
+
+    .site-nav {
+        width: 100%;
+    }
+
+    .site-nav__link {
+        white-space: nowrap;
+    }
+    
+    .hero {
+        flex-direction: row;
+        text-align: left;
+        justify-content: space-between;
+    }
+    
+    .hero__content {
+        text-align: left;
+        flex: 1;
+    }
+    
+    .filters-form {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+    
+    .filters-form .button {
+        width: auto;
+    }
+}
+
+/* ---------- 3. Десктоп (от 1024px) ---------- */
+@media (min-width: 1024px) {
+    main, 
+    .site-header__inner, 
+    .site-footer {
+        max-width: var(--container-width);
+        padding: 0;
+    }
+    
+    .products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    
+    .catalog-layout {
+        display: grid;
+        grid-template-columns: 260px minmax(0, 1fr);
+        align-items: start;
+    }
+    
+    .product-detail {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+    }
+    
+    .product-detail__info {
+        align-items: flex-start;
+        text-align: left;
+    }
+}

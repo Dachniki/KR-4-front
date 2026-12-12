@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Корзина — Камни</title><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><script src="js/data.js" defer></script><script src="js/cart.js" defer></script><script src="js/main.js" defer></script>
+    <script src="js/modal.js" defer></script></head>
+<body><header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="index.html">Камни</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="cart.html" aria-current="page">Корзина (<span data-cart-count>0</span>)</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <button class="button button--secondary theme-toggle" id="theme-toggle" type="button">☾ Тёмная тема</button>
+  </div>
+</header>
+<main><section class="section"><h1 class="section__title">Корзина</h1><p class="section__text">Добавленные товары сохраняются в браузере.</p><div id="cart-items" class="cart-items" aria-live="polite"></div><div class="cart-summary"><p id="cart-total" class="cart-total">Итого: 0 ₽</p><a class="button button--primary" href="order.html">Оформить заявку</a><a class="button button--secondary" href="catalog.html">Продолжить покупки</a></div></section><section class="section"><h2 class="section__title">Избранное</h2><div id="favorites-list" class="favorites-list"></div></section></main>
+<footer class="site-footer"><p class="site-footer__text">&copy; 2026 Учебный проект. КР №4 — JavaScript.</p></footer></body></html>

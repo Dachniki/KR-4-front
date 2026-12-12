@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Контактная информация учебного интернет-магазина.">
+    <title>Контакты — Учебный интернет-магазин</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+
+    <header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__logo" href="index.html">Камни</a>
+    <nav class="site-nav" aria-label="Основная навигация">
+      <ul class="site-nav__list">
+        <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="product.html">Товар</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="order.html">Заявка</a></li>
+        <li class="site-nav__item"><a class="site-nav__link" href="cart.html">Корзина (<span data-cart-count>0</span>)</a></li>
+        <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="contacts.html" aria-current="page">Контакты</a></li>
+      </ul>
+    </nav>
+    <button class="button button--secondary theme-toggle" id="theme-toggle" type="button">☾ Тёмная тема</button>
+  </div>
+</header>
+
+    <main id="main">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+            <a class="breadcrumbs__link" href="index.html">Главная</a>
+            <span class="breadcrumbs__current">Контакты</span>
+        </nav>
+
+        <section class="section">
+            <h1 class="section__title">Контакты</h1>
+            <p class="section__text">
+                Здесь размещается контактная информация учебного интернет-магазина.
+            </p>
+            <ul class="contacts-list">
+                <li class="contacts-list__item">Телефон: +7 (900) 000-00-00</li>
+                <li class="contacts-list__item">E-mail: info@example.com</li>
+                <li class="contacts-list__item">Адрес: г. Москва, учебный проект</li>
+            </ul>
+        </section>
+
+        <section class="section" id="feedback">
+            <h2 class="section__title">Обратная связь</h2>
+            <p class="section__text">
+                Для отправки заявки используйте страницу «Заявка».
+            </p>
+            <a class="button button--primary" href="order.html">Перейти к форме заявки</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p class="site-footer__text">&copy; 2026 Учебный проект. Все права защищены.</p>
+        <p class="site-footer__text">Дисциплина: Фронтенд и бэкенд разработка</p>
+    </footer>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/cart.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/modal.js" defer></script>
+
+</body>
+</html>
